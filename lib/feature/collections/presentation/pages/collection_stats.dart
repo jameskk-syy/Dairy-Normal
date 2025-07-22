@@ -36,17 +36,13 @@ class CollectorsStats extends StatelessWidget {
         lastDate: DateTime(2100),
       );
 
-      if (pickedDate != null) {
-        debugPrint("$pickedDate");
-        String formattedDate = DateFormat.yMMMd().format(pickedDate);
-        debugPrint(formattedDate);
+      debugPrint("$pickedDate");
+      String formattedDate = DateFormat.yMMMd().format(pickedDate!);
+      debugPrint(formattedDate);
 
-        formattedMonth = DateFormat.yMMM().format(pickedDate);
-        month = pickedDate.month;
-      } else {
-        debugPrint("Date is not selected");
-      }
-    }
+      formattedMonth = DateFormat.yMMM().format(pickedDate);
+      month = pickedDate.month;
+        }
 
     return MultiBlocProvider(
       providers: [

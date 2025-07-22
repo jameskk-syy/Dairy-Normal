@@ -59,7 +59,6 @@ import '../data/database/app_database.dart';
 import '../data/datasources/remote/core_remote_data_source.dart';
 import '../data/repository/core_repository_impl.dart';
 import '../network/network.dart';
-import '../utils/user_data.dart';
 
 final sl = GetIt.instance;
 

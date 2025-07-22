@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'package:awesome_dialog/awesome_dialog.dart';
 import 'package:dairytenantapp/feature/collections/presentation/pages/qc_page.dart';
-import 'package:dairytenantapp/feature/farmers/presentation/blocs/farmers_cubit.dart';
 import '../../../../core/presentation/navigation/navigation_container.dart';
 import '../../../../core/utils/user_data.dart';
 import '../../../../core/utils/utils.dart';
