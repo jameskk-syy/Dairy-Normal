@@ -47,7 +47,6 @@ class LoginCubit extends Cubit<LoginState> {
   saveMccId() async {
     final sharedPrefs = sl<SharedPreferences>();
     final cubit = sl<FeedsRequestsCubit>();
-    print("user id ${getUserData().id}");
     await cubit.getCollectorPickupLocations(getUserData().id!).then((value) {
       final state = cubit.state;
 

@@ -202,6 +202,7 @@ Future<void> initExternal() async {
         onRequest: (RequestOptions options, RequestInterceptorHandler handler) {
           options.headers['Authorization'] =
               "Bearer ${getUserData().token ?? ""}";
+          options.headers['X-Tenant-Id'] = getUserData().tenantId;
           return handler.next(options);
         },
       ),

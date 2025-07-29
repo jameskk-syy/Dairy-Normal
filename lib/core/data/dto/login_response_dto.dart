@@ -1,7 +1,7 @@
 import '../../../feature/auth/domain/models/login_response.dart';
 
 class LoginResponseDto extends LoginResponse {
-  const LoginResponseDto({super.id, super.username, super.mobile, super.roles, super.token});
+  const LoginResponseDto({super.id, super.username, super.mobile, super.roles, super.token, super.tenantId});
 
   factory LoginResponseDto.fromJson(Map<String, dynamic> json) {
     return LoginResponseDto(
@@ -10,6 +10,7 @@ class LoginResponseDto extends LoginResponse {
       mobile: json['mobile'],
       roles: json['roles'] != null ? (json['roles'] as List).map((i) => RolesDto.fromJson(i)).toList() : null,
       token: json['token'],
+      tenantId: json['tenantId']
     );
   }
 
@@ -20,6 +21,7 @@ class LoginResponseDto extends LoginResponse {
       'mobile': mobile,
       'roles': roles?.map((e) => e.toJson()).toList(),
       'token': token,
+      'tenantId': tenantId
     };
   }
 

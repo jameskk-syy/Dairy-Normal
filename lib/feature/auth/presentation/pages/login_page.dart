@@ -87,7 +87,7 @@ class _LoginPageState extends State<LoginPage> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: <Widget>[
                     LargeText(
-                      text: "Bahati Dairy Tenant",
+                      text: "Emtech Dairy Tenant",
                       fontWeight: FontWeight.w700,
                       size: 35,
                     ),

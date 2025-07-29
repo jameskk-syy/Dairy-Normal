@@ -1,18 +1,24 @@
 import 'package:equatable/equatable.dart';
 
-class LoginResponse extends Equatable{
+class LoginResponse extends Equatable {
   final int? id;
   final String? username;
   final String? mobile;
   final List<Roles>? roles;
   final String? token;
+  final String? tenantId;
 
-  const LoginResponse({this.id, this.username, this.mobile, this.roles, this.token});
+  const LoginResponse({
+    this.id,
+    this.username,
+    this.mobile,
+    this.roles,
+    this.token,
+    this.tenantId
+  });
 
   @override
-  List<Object?> get props => [id, username, mobile, roles, token];
-
-
+  List<Object?> get props => [id, username, mobile, roles, token, tenantId];
 }
 
 class Roles extends Equatable {
@@ -24,18 +30,15 @@ class Roles extends Equatable {
   @override
   List<Object?> get props => [name, accessRights];
 
-
   Map<String, dynamic> toJson() {
     return {
       'name': name,
       'accessRights': accessRights?.map((e) => e.toJson()).toList(),
     };
   }
-
-
 }
 
-class AccessRights extends Equatable{
+class AccessRights extends Equatable {
   final String? name;
   final String? accessRights;
 
@@ -45,10 +48,6 @@ class AccessRights extends Equatable{
   List<Object?> get props => [name, accessRights];
 
   Map<String, dynamic> toJson() {
-    return {
-      'name': name,
-      'accessRights': accessRights,
-    };
+    return {'name': name, 'accessRights': accessRights};
   }
-
 }

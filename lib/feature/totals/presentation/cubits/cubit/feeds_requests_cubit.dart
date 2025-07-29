@@ -80,6 +80,7 @@ class FeedsRequestsCubit extends Cubit<FeedsRequestsState> {
           ),
         ),
         (data) {
+          print("fdghjgfdsa $data");
           emit(
             state.copyWith(
               uiState: UIState.success,

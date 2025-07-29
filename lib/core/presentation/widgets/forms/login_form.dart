@@ -14,7 +14,7 @@ Widget loginForm(BuildContext context, GlobalKey formKey,TextEditingController e
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // SizedBox(height: MediaQuery.of(context).size.width/7.5,),
-          const Padding(padding: EdgeInsets.only(bottom: 10, top: 8), child: Text('Hi There 👋, \nSign In Here', style: TextStyle(fontWeight: FontWeight.w500, fontSize: 18),),),
+          const Padding(padding: EdgeInsets.only(bottom: 10, top: 8), child: Text('Sign In Here', style: TextStyle(fontWeight: FontWeight.w500, fontSize: 18),),),
           emailField(emailCont),
           passField('Password', obscure, toggleFunc, passCont, passWidget),
           Row(

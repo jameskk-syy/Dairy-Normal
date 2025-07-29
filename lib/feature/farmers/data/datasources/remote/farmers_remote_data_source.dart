@@ -41,7 +41,6 @@ class FarmersRemoteDataSourceImpl implements FarmersRemoteDataSource {
       }
 
       final response = await dio.get('${Constants.kBaserUrl}$url');
-      log.i("farmer ${response.data['entity'][0]}");
       return FarmerResponseDto.fromJson(response.data);
     } catch (exception) {
       if (kDebugMode) {

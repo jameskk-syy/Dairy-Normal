@@ -89,14 +89,12 @@ class CanRemoteDataSourceImpl implements CoreRemoteDataSource {
       String url = "";
       print("collectorId $collectorId");
       if (userRole() == "TRANSPORTER") {
-        print("hereeeeeeeee");
         url = "pickuplocations/transporter/$collectorId";
       } else {
         url = "pickuplocations/collector/$collectorId";
       }
 
       final response = await dio.get('${Constants.kBaserUrl}$url');
-      print("responseeeeeeee $response");
       if (kDebugMode) {
         log.e(response.data);
       }
