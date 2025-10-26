@@ -1,6 +1,10 @@
 class Constants {
   const Constants._();
-  static const String kBaserUrl = 'http://172.16.10.215:9600/api/v1/';
+  // static const String kBaserUrl = 'http://192.168.100.165:9600/api/v1/';
+  // static const String kBaserUrl = 'https://dairymultitenant.emtechhouse.co.ke:9602/api/v1/';
+  //  static const String kBaserUrl = 'http://172.16.0.25:9602/api/v1/';
+   static const String kBaserUrl = 'http://197.155.71.138:9602/api/v1/';
+  // 172.16.9.84:9600
   // 172.16.9.84:9600
   // 18.219.121.50:9900
   static const String SERVER_FAILURE_MESSAGE =

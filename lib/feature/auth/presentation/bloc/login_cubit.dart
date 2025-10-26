@@ -30,8 +30,8 @@ class LoginCubit extends Cubit<LoginState> {
           ),
         ),
         (data) {
-          saveMccId();
-          saveRouteId();
+          // saveMccId();
+          // saveRouteId();
           emit(state.copyWith(uiState: UIState.success, loginResponse: data));
         },
       );
